@@ -1,3 +1,6 @@
+---
+icon: 💡
+---
 # Propuesta tareas
 
 | #          | Título del ticket                                                            | Depende de                                                | Listo cuando                                                                                                                                                   |
