@@ -5,5 +5,6 @@ icon: 🗓️
 
 ## Top priorities
 
-* Mandar 
+* Terminar atlas
+* Prepararme para la presentación
 * Mandar status PoC
