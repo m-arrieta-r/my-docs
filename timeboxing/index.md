@@ -5,7 +5,7 @@ icon: 🗓️
 
 ## Top priorities
 
-* ~~Terminar atlas~~
+* ~~Terminar atlas -> Dudas para Carlos~~
 * ~~Prepararme para la presentación~~
 * Seguimiento PoC
 * ~~Revisar docu de naranjo~~
