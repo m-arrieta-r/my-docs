@@ -13,3 +13,4 @@ icon: 🗓️
 ## Secondary tasks
 
 * Revisar rubro que tengo dudas
+* Revisar Atlas, errores atlas
