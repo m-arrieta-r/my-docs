@@ -7,9 +7,9 @@ icon: 🗓️
 
 * ~~Terminar atlas -> Dudas para Carlos~~
 * ~~Prepararme para la presentación~~
-* Seguimiento PoC
+* Seguimiento PoC -> Update Carlos
 * ~~Revisar docu de naranjo~~
-* Tiquete asignado
+* Tiquete asignado -> Dudas para Carlos
 
 ## Secondary tasks
 
