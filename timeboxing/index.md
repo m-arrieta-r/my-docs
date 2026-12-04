@@ -8,7 +8,7 @@ icon: 🗓️
 * ~~Terminar atlas~~
 * ~~Prepararme para la presentación~~
 * Seguimiento PoC
-* Revisar docu de naranjo
+* ~~Revisar docu de naranjo~~
 
 ## Secondary tasks
 
