@@ -9,6 +9,7 @@ icon: 🗓️
 * ~~Prepararme para la presentación~~
 * Seguimiento PoC
 * ~~Revisar docu de naranjo~~
+* Tiquete asignado
 
 ## Secondary tasks
 
