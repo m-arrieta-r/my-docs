@@ -6,7 +6,7 @@ icon: 🗓️
 ## Top priorities
 
 * ~~Terminar atlas~~
-* Prepararme para la presentación
+* ~~Prepararme para la presentación~~
 * Seguimiento PoC
 * Revisar docu de naranjo
 
