@@ -12,5 +12,6 @@ icon: 🗓️
 
 ## Secondary tasks
 
+* Tiquete asignado -> Dudas para Carlos
 * Revisar rubro que tengo dudas
 * Revisar Atlas, errores atlas
