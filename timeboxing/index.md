@@ -7,7 +7,7 @@ icon: 🗓️
 
 * Seguimiento PoC
   * Actualización semanal
-  * 
+  * Seguimiento
 
 ## Secondary tasks
 
