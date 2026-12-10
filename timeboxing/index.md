@@ -5,9 +5,8 @@ icon: 🗓️
 
 ## Top priorities
 
-* ~~Terminar atlas -> Dudas para Carlos~~
-* Seguimiento PoC -> Update Carlos
-* ~~Revisar docu de naranjo~~
+* Seguimiento PoC
+  * Actualización de 
 * Tiquete asignado -> Dudas para Carlos
 
 ## Secondary tasks
