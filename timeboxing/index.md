@@ -13,4 +13,4 @@ icon: 🗓️
 
 * Tiquete asignado: errores Atlas
 * Revisar rubro que tengo dudas
-* Revisar Atlas, errores Atlas
+* Requerimientos de la nube, AS IS, como vamos a eligir.
