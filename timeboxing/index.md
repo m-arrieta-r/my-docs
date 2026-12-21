@@ -5,7 +5,7 @@ icon: 🗓️
 
 ## Top priorities
 
-* 
+* Proveedor nube
 * Seguimiento PoC
   * Actualización semanal
   * Seguimiento
